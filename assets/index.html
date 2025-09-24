@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comic-Con Giveaway</title>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #00164D;
+            color: #b3b9ca;
+        }
+
+        /* Container */
+        #giveaway-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding-top: 111px;
+            padding-bottom: 111px;
+            gap: 98px;
+            
+        }
+
+        /* Left Section */
+        #giveaway-left {
+            flex-basis: 50%;
+        }
+
+        #giveaway-logo img {
+            box-sizing: border-box;
+            height: auto;
+            max-width: 100%;
+            vertical-align: bottom;
+        }
+
+        #giveaway-info h2 {
+            margin-top: 36.34px;
+            color: #fff;
+            font-weight: 600;
+            font-size: 30px;
+        }
+
+        #giveaway-info p {
+            margin-top: 6px;
+            font-weight: 400;
+            font-size: 18px;
+            line-height: normal;
+            color: #b3b9ca;
+            max-width: 461px;
+        }
+
+        #giveaway-info ul {
+
+            padding: 0;
+            columns: 2;
+            margin-top: 23px;
+            margin-bottom: 47px;
+        }
+
+        #giveaway-info li {
+            margin: 5px 14px;
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 100%;
+            color: #b3b9ca;
+        }
+
+        #giveaway-footer {
+            margin-top: 30px;
+        }
+
+        #giveaway-footer img {
+            box-sizing: border-box;
+            height: auto;
+            max-width: 100%;
+            vertical-align: bottom;
+            border-radius: 20px;
+            border: 1px solid white;
+        }
+
+        /* Right Section Giveaway Ended Card */
+        #giveaway-right {
+            flex-basis: 50%;
+            text-align: center;
+            color: #000;
+        }
+
+        #giveaway-right .giveaway-end-text{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: nowrap;
+            gap: 11.7px;
+            margin-bottom: 33.57px;
+            margin-left: 143px !important;
+            margin-right: 54px !important;
+
+        }
+
+        #giveaway-card-outer {
+            background: #ffffff;
+            border-radius: 42.9px;
+          
+            max-width: 100% !important;
+            box-shadow: 0px 5px 65px 0px #0000004d;
+            padding-right: 49.81px;
+            padding-left: 49.81px;
+            padding-top: 47.97px;
+            padding-bottom: 47.97px;
+            height: auto !important;
+        }
+
+        #giveaway-card-inner {
+            background: #000000cc;
+            /* grey inner background */
+            border-radius: 15px;
+            padding: 20px;
+            color: #b3b9ca;
+        }
+
+        #giveaway-card-inner h3 {
+            padding: 20px 30px;
+            margin: 0 20px;
+            font-size: 24px;
+            text-align: center;
+
+        }
+
+        #giveaway-card-inner p {
+            font-size: 14px;
+            margin-bottom: 20px;
+            padding: 20px 30px;
+            margin-top: 0;
+        }
+
+        .icon-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .icon-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: 12px;
+            flex: 1;
+            min-width: 80px;
+        }
+
+        .icon-item svg {
+            width: 24px;
+            height: 24px;
+            margin-bottom: 5px;
+        }
+
+        /* Responsive */
+        @media(max-width: 900px) {
+            #giveaway-container {
+                flex-direction: column;
+            }
+
+            #giveaway-right {
+                margin-top: 20px;
+            }
+        }
+         @media(max-width: 801px){
+             #giveaway-left {
+            padding-left: 50px;
+            padding-right: 50px;
+        }
+         #giveaway-footer img {
+            display: none;
+        }
+        #giveaway-card-outer {
+            border-radius: 0;
+        width: 100vw !important;}
+             #giveaway-container {
+                gap: 0;}
+            
+         }
+         #giveaway-right .giveaway-end-text{
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+         }
+         
+    </style>
+</head>
+
+<body>
+
+    <!-- Container -->
+    <div id="giveaway-container">
+
+        <!-- Left Content -->
+        <div id="giveaway-left">
+
+            <!-- Logo -->
+            <div id="giveaway-logo">
+                <img src="https://comicbook.com/wp-content/uploads/sites/4/2025/07/duo-logo-image-banner_16ab27.png"
+                    alt="Logo">
+            </div>
+
+            <!-- Info -->
+            <div id="giveaway-info">
+                <h2>Comic-Con Giveaway</h2>
+                <p>
+                    ComicBook.com and Displate are lighting up San Diego Comic-Con 2025 with a free giveaway!
+                    Enter the quick form for a shot at signed Displate metal posters by these stars.
+                    10 winners will be randomly selected at the end of the giveaway.
+                    Pop-art treasures await—snag your chance now!
+                </p>
+                <ul>
+                    <li>Bobby Lee</li>
+                    <li>Tatiana Maslany</li>
+                    <li>Daniel Dae Kim</li>
+                    <li>Ashley Eckstein</li>
+                    <li>Todd McFarlane</li>
+                    <li>Alan Tudyk</li>
+                    <li>Andy Samberg</li>
+                    <li>Cast of Lilo and Stitch</li>
+                    <li>Gene Yang</li>
+                </ul>
+            </div>
+
+            <!-- Footer Image -->
+            <div id="giveaway-footer">
+                <img src="https://comicbook.com/wp-content/uploads/sites/4/2025/07/COMIC_BOOK_BANNER-1-e1753436007293_82407e.png?w=1024"
+                    alt="Card Image">
+            </div>
+
+        </div>
+
+        <!-- Right Giveaway Ended Card -->
+        <div id="giveaway-right">
+            <p class="giveaway-end-text">Giveaway Ended</p>
+            <div id="giveaway-card-outer">
+                <div id="giveaway-card-inner">
+                    <h3>Enter the Displate Comic-Con Giveaway 2025!</h3>
+                    <p>This sweepstakes ended on 9-15-2025 11:59 PM Central Time</p>
+
+                    <div class="icon-row">
+                        <div class="icon-item">
+                            <i data-lucide="users"></i>
+                            <span>10 Winners</span>
+                        </div>
+                        <div class="icon-item">
+                            <i data-lucide="calendar"></i>
+                            <span>Ends 9-15-2025</span>
+                        </div>
+                        <div class="icon-item">
+                            <i data-lucide="clock"></i>
+                            <span>No Time Left</span>
+                        </div>
+                        <div class="icon-item">
+                            <i data-lucide="file-text"></i>
+                            <span>View Rules</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Activate Lucide icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>
